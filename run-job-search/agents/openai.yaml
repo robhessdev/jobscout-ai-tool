@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run a Job and Gig Search"
+  short_description: "Find, verify, and track paid work"
+  default_prompt: "Use $run-job-search to find paid opportunities that fit my goals and update my lead tracker."
