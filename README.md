@@ -3,7 +3,7 @@
 # JobScout AI Tool
 **Find work that fits. Verify it. Know what to do next.**
 
-A reusable AI skill for job seekers, freelancers, career changers and people looking for extra income.
+An agent-agnostic AI tool for job seekers, freelancers, career changers and people looking for extra income. Use one AI agent or multiple coordinated agents.
 
 ![Workflow: define criteria, verify listings, rank matches, decide next steps](docs/workflow.svg)
 
@@ -24,9 +24,9 @@ The default is search and review, not applying or contacting people.
 
 ## Quick start
 
-**1. Choose your assistant.** Use a skill-capable assistant with web search, or give the skill files to a regular assistant that can browse. No special paid service or application is required by this project.
+**1. Choose your agent or agents.** Use any AI agent with web search. A single agent can handle the whole workflow, or multiple agents can divide the work. No particular provider or paid service is required.
 
-**2. Install or share the skill.** Copy the entire `jobscout-ai-tool/` folder, including references and assets. In a project, use `.agents/skills/jobscout-ai-tool/` for Codex or `.claude/skills/jobscout-ai-tool/` for Claude Code, subject to your installed version's instructions. Restart or refresh skill discovery if necessary. See [setup instructions](docs/install.md) for manual use without a skill loader.
+**2. Install or share the skill.** Copy the entire `jobscout-ai-tool/` folder, including references and assets. Install it in the skill directory supported by your chosen agent, or supply the files directly. Restart or refresh skill discovery if necessary. See [setup instructions](docs/install.md) for manual use without a skill loader.
 
 **3. Ask for a search.** Paste this:
 
@@ -54,9 +54,8 @@ Each recommendation should include pay, location, due date when known, why it fi
 
 | Environment | What works |
 | --- | --- |
-| Codex | Skill discovery verified in an isolated project. Live search requires a network-enabled session and search tools. |
-| Claude Code | Setup based on its documented skill format; actual loading and live searches have not been independently verified. |
-| Other assistants | Manual use: supply the complete skill folder or relevant instruction files. The assistant needs browsing for live verification. |
+| Skill-capable AI agent | Install the complete skill folder using the agent’s supported method. Live search requires browsing and verification tools. |
+| Other AI agents | Supply the complete skill folder or relevant instruction files manually. Use one agent or coordinate several agents; no provider is required. |
 | Offline | You can set up a profile, review saved listings, practice and track. Do not call old or inaccessible listings current. |
 
 The skill is location-flexible, not US-only. Specify the country, local work authorization, time zone, preferred currency and geographic restrictions. Search coverage depends on accessible sources, language, eligibility and assistant capability. Country-specific employment and tax advice is outside scope. Do not assume a job marketed as remote accepts applicants everywhere.
