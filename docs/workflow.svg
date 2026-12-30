@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
-<title id="title">Run Job Search workflow</title><desc id="desc">Four stages: define your criteria, verify primary sources, rank realistic matches, decide the next action.</desc>
+<title id="title">JobScout AI Tool workflow</title><desc id="desc">Four stages: define your criteria, verify primary sources, rank realistic matches, decide the next action.</desc>
 <rect width="1000" height="230" rx="15" fill="#10253b"/>
-<text x="35" y="48" font-family="system-ui, sans-serif" font-size="19" letter-spacing="2" font-weight="600" fill="#82dbc3">RUN JOB SEARCH</text>
+<text x="35" y="48" font-family="system-ui, sans-serif" font-size="19" letter-spacing="2" font-weight="600" fill="#82dbc3">JOBSCOUT AI TOOL</text>
 <text x="35" y="82" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#ffffff">A practical path from search to decision</text>
 <g font-family="system-ui, sans-serif">
 <g transform="translate(35 108)"><rect width="214" height="88" rx="9" fill="#1b3b55" stroke="#365871"/><text x="14" y="24" font-size="13" font-weight="700" fill="#82dbc3">01 / DEFINE</text><text x="14" y="50" font-size="17" font-weight="600" fill="#fff">Your criteria</text><text x="14" y="70" font-size="13" fill="#bdd3df">Fit, pay and constraints</text></g>

@@ -1,9 +1,9 @@
 ---
-name: run-job-search
+name: jobscout-ai-tool
 description: Find, verify, rank and track paid jobs, freelance gigs, short shifts and paid studies against a person's confirmed goals. Use for one-off or recurring searches, permitted outreach drafts, application tracking and coordinated scouts.
 ---
 
-# Run a job and gig search
+# JobScout AI Tool
 
 ## 1. Establish the hunt
 

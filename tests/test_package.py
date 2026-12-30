@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "run-job-search"
+SKILL = ROOT / "jobscout-ai-tool"
 
 
 def rows(path):
@@ -19,7 +19,7 @@ class PackageTests(unittest.TestCase):
         text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
         self.assertTrue(text.startswith("---\n"))
         metadata = text.split("---", 2)[1]
-        self.assertRegex(metadata, r"(?m)^name: run-job-search$")
+        self.assertRegex(metadata, r"(?m)^name: jobscout-ai-tool$")
         self.assertRegex(metadata, r"(?m)^description: .+")
         self.assertTrue((SKILL / "agents/openai.yaml").is_file())
         for name in ("intake", "workroom", "outreach", "sources"):

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Run Job Search
+# JobScout AI Tool
 **Find work that fits. Verify it. Know what to do next.**
 
 A reusable AI skill for job seekers, freelancers, career changers and people looking for extra income.
@@ -26,15 +26,15 @@ The default is search and review, not applying or contacting people.
 
 **1. Choose your assistant.** Use a skill-capable assistant with web search, or give the skill files to a regular assistant that can browse. No special paid service or application is required by this project.
 
-**2. Install or share the skill.** Copy the entire `run-job-search/` folder, including references and assets. In a project, use `.agents/skills/run-job-search/` for Codex or `.claude/skills/run-job-search/` for Claude Code, subject to your installed version's instructions. Restart or refresh skill discovery if necessary. See [setup instructions](docs/install.md) for manual use without a skill loader.
+**2. Install or share the skill.** Copy the entire `jobscout-ai-tool/` folder, including references and assets. In a project, use `.agents/skills/jobscout-ai-tool/` for Codex or `.claude/skills/jobscout-ai-tool/` for Claude Code, subject to your installed version's instructions. Restart or refresh skill discovery if necessary. See [setup instructions](docs/install.md) for manual use without a skill loader.
 
 **3. Ask for a search.** Paste this:
 
 > Help me find paid work that fits my skills and schedule. Ask the setup questions, confirm my criteria, find and verify suitable listings, and rank the best three. Do not contact anyone or apply on my behalf.
 
-Answer [six quick questions](run-job-search/references/intake.md): your goal/timing, skills, location, schedule/pay, other limits and permitted actions. The assistant should summarize the profile for correction before ranking; you can say “unknown” or skip nonessential details.
+Answer [six quick questions](jobscout-ai-tool/references/intake.md): your goal/timing, skills, location, schedule/pay, other limits and permitted actions. The assistant should summarize the profile for correction before ranking; you can say “unknown” or skip nonessential details.
 
-**4. Review the results.** Open the original links and decide what to pursue. For later searches, reuse the confirmed profile and optionally copy the [blank tracker](run-job-search/assets/tracker.csv) into a private folder.
+**4. Review the results.** Open the original links and decide what to pursue. For later searches, reuse the confirmed profile and optionally copy the [blank tracker](jobscout-ai-tool/assets/tracker.csv) into a private folder.
 
 ## What you get
 
@@ -72,6 +72,6 @@ The skill is location-flexible, not US-only. Specify the country, local work aut
 
 Read [the testing notes](TESTING.md) and [security guidance](SECURITY.md). The repository is a portable prompt-based skill rather than a standalone app, scraper or recruiting service. Structural tests, fictional scenarios, live evidence checks and host compatibility are different types of validation; test claims are deliberately limited.
 
-Feedback is welcome through repository issues. Please use synthetic examples, not real resumes or personal applicant data. See [the skill itself](run-job-search/SKILL.md) for the complete workflow.
+Feedback is welcome through repository issues. Please use synthetic examples, not real resumes or personal applicant data. See [the skill itself](jobscout-ai-tool/SKILL.md) for the complete workflow.
 
 Licensed under [MIT](LICENSE).
